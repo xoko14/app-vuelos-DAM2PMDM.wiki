@@ -1,1 +1,1 @@
-Welcome to the app-vuelos-DAM2PMDM wiki!
+Proxecto de final do primeiro trimestre da asignatura Programación Multimedia e Dispositivos Móviles de DAM 2 por Xoquín Pérez Blanco.
